@@ -38,7 +38,6 @@
   },
   "overrides": {
     "css-what": "^8.1.0",
-    "minimatch": "^11.0.1",
     "vue-template-compiler": "npm:empty-npm-package@1.0.0"
   }
 }
